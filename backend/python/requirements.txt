@@ -1,0 +1,18 @@
+# Disarankan: Python 3.10 atau 3.11 (64-bit) di Windows.
+# Buat virtual environment dulu:  python -m venv venv  &&  venv\Scripts\activate
+#
+# Versi dikunci agar saling kompatibel (TensorFlow 2.15 + NumPy 1.x + MediaPipe 0.10.14).
+flask==3.0.3
+waitress==3.0.0
+numpy==1.26.4
+opencv-python==4.9.0.80
+opencv-contrib-python==4.9.0.80   # ditarik MediaPipe; versi disamakan agar modul cv2 tidak bentrok
+tensorflow==2.15.1
+tf-keras==2.15.0
+deepface>=0.0.93
+mediapipe==0.10.14
+protobuf>=4.25.3,<5
+
+# --- OPSIONAL: lapisan anti-spoofing MiniFASNet bawaan DeepFace -------------
+# Pasang torch, lalu set USE_DEEPFACE_ANTISPOOF=1 di backend/.env
+# torch

@@ -1,0 +1,7 @@
+# Perlindungan tingkat Apache (XAMPP default: AllowOverride All).
+# Blokir akses langsung ke file sensitif / sumber Python / SQL / dokumen.
+<FilesMatch "(^\.env|\.(env|py|pyc|sql|md|txt|example|ini|log)$)">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes

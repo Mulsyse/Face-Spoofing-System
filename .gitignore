@@ -1,0 +1,39 @@
+# ====== Rahasia (JANGAN PERNAH di-commit) ======
+.env
+backend/.env
+*.pem
+*.key
+
+# ====== Data biometrik / data pengguna ======
+# Foto wajah pengguna. Folder tetap ada lewat .gitkeep.
+uploads/faces/*
+!uploads/faces/.gitkeep
+
+# Export database berisi akun + template wajah. Hanya skema yang boleh di-commit.
+database/*.sql
+!database/face_spoofing_db.sql
+*.sqlite
+*.db
+*.dump
+*.bak
+
+# ====== Python ======
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.deepface/
+
+# ====== Dependensi/aset yang bisa diunduh ulang ======
+frontend/assets/vendor/
+node_modules/
+
+# ====== Editor, OS, log, kemasan ======
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log
+*.zip

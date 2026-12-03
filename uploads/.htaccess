@@ -1,0 +1,4 @@
+# Gambar wajah TIDAK boleh diakses langsung lewat URL.
+# Satu-satunya jalan: backend/php/api/face_image.php (cek session + pemilik).
+Require all denied
+Options -Indexes
